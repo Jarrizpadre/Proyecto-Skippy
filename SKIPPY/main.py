@@ -91,7 +91,11 @@ class NothingSkippyRobotOS:
 
         lbl_title = tk.Label(
             top_bar,
+<<<<<<< HEAD
             text="SKIPPY",
+=======
+            text="SKIPPY (R) ROBOT",
+>>>>>>> fb4f549cfa87b6ddd7f6fd3738f2ad9028f59d33
             font=("Consolas", 22, "bold"),
             fg=self.C_WHITE,
             bg=self.C_BG,
